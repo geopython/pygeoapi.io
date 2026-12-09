@@ -6,8 +6,10 @@ copyright = "© 2019 - 2026 pygeoapi development team"
 site_url = "https://pygeoapi.io"
 repo_url = "https://github.com/geopython/pygeoapi.io"
 docs_dir = "docs"
-directory_urls = true
-ignore_files = ["README.md"]
+use_directory_urls = true
+exclude_docs = """
+README.md
+"""
 
 nav = [
     { "Home" = "index.md"},
