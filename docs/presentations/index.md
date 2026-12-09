@@ -41,6 +41,7 @@ title: Presentations
 
 ## Publications
 
+- Tom Kralidis et al., pygeoapi. Zenodo. doi: [10.5281/zenodo.5999665](https://doi.org/10.5281/zenodo.5999665)
 - Martinelli, F., Ongaro, T.E., Montagna, C.P. et al. A pygeoapi-based platform for exposing geoscientific processing services. Earth Sci Inform 20, 22 (2027). https://doi.org/10.1007/s12145-026-02324-2
 
 
