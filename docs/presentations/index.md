@@ -38,3 +38,9 @@ title: Presentations
 - [pygeoapi installation for Windows](https://youtu.be/piNgi8HWAUY?si=IxTXRD1aNdk-6p5e)
 - [How to implement OGC API - Features by using pygeoapi](https://youtu.be/PMCTHZu4BxI?si=QSiVQmNcV9xgSK44)
 - [Implementing OGC API - Processes with prefect and pygeoapi](https://youtu.be/w-KRCe4Mguc?si=KUTxAoLhav6_4-Z7)
+
+## Publications
+
+- Martinelli, F., Ongaro, T.E., Montagna, C.P. et al. A pygeoapi-based platform for exposing geoscientific processing services. Earth Sci Inform 20, 22 (2027). https://doi.org/10.1007/s12145-026-02324-2
+
+
