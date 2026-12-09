@@ -4,7 +4,7 @@ title: pygeoapi - an OGC API to geospatial data
 
 ![pygeoapi logo](img/pygeoapi-logo.png "pygeoapi logo")
 
-[![DOI](https://zenodo.org/badge/121585259.svg)](https://doi.org/10.5281/zenodo.5999665)
+[![DOI](https://img.shields.io/badge/DOI-10.5281%2Fzenodo.5999665-blue.svg)](https://doi.org/10.5281/zenodo.5999665)
 
 pygeoapi is a Python server implementation of the [OGC API suite of standards](https://ogcapi.ogc.org). The project emerged as part of the next generation OGC API efforts in 2018 and provides the capability for organizations to deploy a RESTful OGC API endpoint using OpenAPI, GeoJSON, and HTML. pygeoapi is [open source](https://opensource.org) and released under an [MIT license](https://github.com/geopython/pygeoapi/blob/master/LICENSE.md).
 
