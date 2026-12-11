@@ -394,13 +394,26 @@
         {
             "type": "Feature",
             "properties": {
-                "url": "<a target=\"_blank\" href=\"https://ogcapi.hidrografico.pt/\">Marine Geospatial Data (IH), Portugal</a>"
+                "url": "<a target=\"_blank\" href=\"https://ogcapi.hidrografico.pt\">Marine Geospatial Data (IH), Portugal</a>"
             },
             "geometry": {
                 "type": "Point",
                 "coordinates": [
                     -9.159756,
                     38.708508
+                ]
+            }
+        },
+        {
+            "type": "Feature",
+            "properties": {
+                "url": "<a target=\"_blank\" href=\"https://ogcapi.lneg.pt\">National Laboratory of Energy and Geology, P.I., Portugal</a>"
+            },
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    -9.21146,
+                    38.731745
                 ]
             }
         }
